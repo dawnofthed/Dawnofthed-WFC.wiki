@@ -12,8 +12,16 @@ replace the hosts file contents using this file.
 next setup your bootmii Nand files in a physical wii. you must have a softmodded wii to continue.
 create a backup of your nand, in bootmii. you can use ether a gamecube controller or the power to navigate
 and reset to select.
+
+Setup these 3 files here in \Dolphin Emulator\Wii
+
+clientca.pem
+clientcakey.pem
+rootca.pem
 ---------------------------------------------
 NoSSL code here!
+
+
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
