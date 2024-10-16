@@ -7,7 +7,8 @@ type both the windows key and the R key and enter this path...
 Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this file.
-[hosts.txt](https://github.com/user-attachments/files/17386558/hosts.txt)
+[hosts (3).txt](https://github.com/user-attachments/files/17396698/hosts.3.txt)
+
 --------------------------------------------
 next setup your bootmii Nand files in a physical wii. you must have a softmodded wii to continue.
 create a backup of your nand, in bootmii. you can use ether a gamecube controller or the power to navigate
