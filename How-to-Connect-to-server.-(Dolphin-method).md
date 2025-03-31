@@ -6,8 +6,24 @@ type both the windows key and the R key and enter this path...
 ------------------------------------------
 Redirecting servers to dawnofthed WFC!
 
-replace the hosts file contents using this file.
-[hosts (3).txt](https://github.com/user-attachments/files/17396698/hosts.3.txt)
+replace the hosts file contents using this.
+26.241.182.152        gamestats.gs.nintendowifi.net
+26.241.182.152        gamestats2.gs.nintendowifi.net
+26.241.182.152        gpcm.gs.nintendowifi.net
+26.241.182.152        gpsp.gs.nintendowifi.net
+26.241.182.152        mariokartwii.available.gs.nintendowifi.net
+26.241.182.152        mariokartwii.gamestats.gs.nintendowifi.net
+26.241.182.152        mariokartwii.gamestats2.gs.nintendowifi.net
+26.241.182.152        mariokartwii.master.gs.nintendowifi.net
+26.241.182.152        mariokartwii.ms19.gs.nintendowifi.net
+26.241.182.152        mariokartwii.natneg1.gs.nintendowifi.net
+26.241.182.152        mariokartwii.natneg2.gs.nintendowifi.net
+26.241.182.152        mariokartwii.natneg3.gs.nintendowifi.net
+26.241.182.152        mariokartwii.sake.gs.nintendowifi.net
+26.241.182.152        naswii.nintendowifi.net
+26.241.182.152        nas.nintendowifi.net
+26.241.182.152        nintendowifi.net
+26.241.182.152        wiimmfi.de
 
 --------------------------------------------
 next setup your bootmii Nand files in a physical wii. you must have a softmodded wii to continue.
@@ -26,17 +42,37 @@ NoSSL code here!
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
-6000CFFC 7C0903A6
-3D607474 616B7073
-800C0000 7C005800
-40A20034 394C0003
-392C0002 7D455378
-38600000 8C050001
-2C000000 38630001
-4082FFF4 8C0A0001
-9C090001 3463FFFF
-4082FFF4 398C0001
-4200FFC0 4E800020
+c0000000 0000001d
+3c004e80 60000020
+900f0000 3d208000
+3d00817f 61292fff
+6108ffef 480000bc
+89690001 2f8b0068
+40be00ac 89690002
+2f8b0074 40be00a0
+89690003 2f8b0074
+40be0094 89690004
+2f8b0070 40be0088
+89690005 2f8b0073
+40be007c 89690006
+2f8b003a 40be0070
+89690007 2f8b002f
+40be0064 89690008
+2f8b002f 40be0058
+89690009 2f8b0000
+419e004c 7d2a4b78
+39600000 48000008
+396b0001 8cea0001
+2f870000 409efff4
+38cbfffd 38e90005
+39400000 39290006
+7cc903a6 48000010
+7cc950ae 7cc751ae
+394a0001 4200fff4
+7c005a14 7c090378
+38090001 7f804040
+409dff40 4e800020
+f0000000 00000000
 
 If you get any error code besides 20100, it's likely you did connect but failed to join the server.
 
