@@ -4,6 +4,12 @@ Note: (These servers are undergoing testing to verify you can access the servers
 type both the windows key and the R key and enter this path... 
 %SystemRoot%\system32\drivers\etc\hosts
 ------------------------------------------
+Every participating Dolphin client has to complete the following steps to be able to join Dawnofthed WFC.
+
+First up, every client systems needs the correct DNS records to be able to connect to the "fake" Nintendo WFC server. These can be provided by adding them to the hosts file of each client. You can also use the "client_dns_modifier" script, which can be run as is within a Python environment or by using the provided executable.
+
+If you'd like, you can use PyInstaller to create your own executable: pyinstaller --uac-admin --onefile --console client_dns_modifier.py
+
 Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this.
