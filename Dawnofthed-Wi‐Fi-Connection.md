@@ -9,4 +9,4 @@ dawnofthed 605 is the lead server owner of the dawnofthed WFC service provided.
 
 Bandon Games is one current tester for debugging issues with the server.
 
-The service is under port forwarding testing but the servers are online.
+The service is fully working for dolphin users but Wii os testing is underway. but the servers are online.
