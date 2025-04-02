@@ -1,6 +1,7 @@
 We modified the dwc server emulator files to put a public release to our service.
+[Dawnofthed WFC template.zip](https://github.com/user-attachments/files/19559941/Dawnofthed.WFC.template.zip)
 
-[Dawnofthed WFC.zip](https://github.com/user-attachments/files/17396995/Dawnofthed.WFC.zip)
+
 
 
 the service is thanks to Barron waffles for making the scripts.
