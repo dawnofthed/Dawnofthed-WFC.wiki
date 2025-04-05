@@ -1,8 +1,11 @@
-1.Download brainslug wii 
-https://github.com/Chadderz121/brainslug-wii/releases/tag/v0.1.2
+1.Download brainslug wii or usb loader gx to disable Nossl checks.
 
-2.Go to dns settings in internet and Change the dns server addresses both to 172.104.88.237
+2.Go to dns settings in internet and Change the dns server addresses both to the address found in our discord https://discord.gg/sUvzDk8S
 
-3.Launch the hb channel and launch brainslug.
+due to security concerns, this feature is limited to a handful of trusted users.
 
-4.information may be incomplete or inaccurate.
+you must be approved by our admin to get access
+
+3.Launch the hb channel and launch the patcher of your choice.
+
+4.turn on NoSSL checks to be disabled on usbloader gx, in brainslug wii, or via a Gecko Code.
