@@ -13,7 +13,8 @@ If you'd like, you can use PyInstaller to create your own executable: pyinstalle
 Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this.
-[hosts.txt](https://github.com/user-attachments/files/19544273/hosts.txt)
+[hosts.txt](https://github.com/user-attachments/files/20177576/hosts.txt)
+
 
 --------------------------------------------
 next setup your bootmii Nand files in a physical wii. you must have a softmodded wii to continue.
@@ -27,12 +28,41 @@ clientcakey.pem
 rootca.pem
 ---------------------------------------------
 code here!
-c0000000 0000001d 3c004e80 60000020 900f0000 3d208000 3d00817f 61292fff 6108ffef 480000bc 89690001 2f8b0068 40be00ac 89690002 2f8b0074 40be00a0 89690003 2f8b0074 40be0094 89690004 2f8b0070 40be0088 89690005 2f8b0073 40be007c 89690006 2f8b003a 40be0070 89690007 2f8b002f 40be0064 89690008 2f8b002f 40be0058 89690009 2f8b0000 419e004c 7d2a4b78 39600000 48000008 396b0001 8cea0001 2f870000 409efff4 38cbfffd 38e90005 39400000 39290006 7cc903a6 48000010 7cc950ae 7cc751ae 394a0001 4200fff4 7c005a14 7c090378 38090001 7f804040 409dff40 4e800020 f0000000 00000000
+c0000000 0000001d
+3c004e80 60000020
+900f0000 3d208000
+3d00817f 61292fff
+6108ffef 480000bc
+89690001 2f8b0068
+40be00ac 89690002
+2f8b0074 40be00a0
+89690003 2f8b0074
+40be0094 89690004
+2f8b0070 40be0088
+89690005 2f8b0073
+40be007c 89690006
+2f8b003a 40be0070
+89690007 2f8b002f
+40be0064 89690008
+2f8b002f 40be0058
+89690009 2f8b0000
+419e004c 7d2a4b78
+39600000 48000008
+396b0001 8cea0001
+2f870000 409efff4
+38cbfffd 38e90005
+39400000 39290006
+7cc903a6 48000010
+7cc950ae 7cc751ae
+394a0001 4200fff4
+7c005a14 7c090378
+38090001 7f804040
+409dff40 4e800020
+f0000000 00000000
 
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
+use this repo to connect to the server IP if having issues or use our dawnofthed wfc server pack release.
+https://github.com/[UltraWFC/server](https://github.com/UltraWFC/server)
 
-If you get any error code besides 20100, it's likely you did connect but failed to join the server.
-
-more info soon...
