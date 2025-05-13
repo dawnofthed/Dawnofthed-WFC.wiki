@@ -28,7 +28,7 @@ Here's a list of most of the error codes i know or ones you may face in our dawn
 
 23917 - IP Banned - Access to the server is denied for all related consoles and profiles.
 
-23921 - Login denied - Console is not known ** This error should never appear **
+23921 - Login denied - Console is not known ** Some servers may have this feature enabled as a defence mechanism to thwart abusive users from circumventing bans. dawnofthed Wi-FI Connection servers need to approve the connection of a Mac Manually and is NOT Automatic. otherwise, this should not appear normally. **
 
 51300-51399: The console is unable to connect to the access point. Double-check the settings and try again.
 
