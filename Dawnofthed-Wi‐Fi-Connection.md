@@ -9,4 +9,4 @@ dawnofthed 605 is the lead server owner of the dawnofthed WFC service provided.
 
 Bandon Games is one current tester for debugging issues with the server.
 
-The service is fully working for dolphin users but Wii os has limited functionality. but the servers are online with good support for Mario kart Wii.
+The service is fully working for dolphin users but Wii os has limited functionality. but the servers are online with good support for Mario kart Wii and Full Support for Super Smash bros Brawl.
