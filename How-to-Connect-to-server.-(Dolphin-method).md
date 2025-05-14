@@ -13,7 +13,8 @@ If you'd like, you can use PyInstaller to create your own executable: pyinstalle
 Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this.
-[hosts.txt](https://github.com/user-attachments/files/20177576/hosts.txt)
+
+[hosts.txt](https://github.com/user-attachments/files/20216706/hosts.txt)
 
 
 --------------------------------------------
