@@ -5,8 +5,25 @@ Dawnofthed-WFC wiki!
 Dawnofthed Wi-Fi Connection is a new alternative to the Nintendo Wi-Fi Connection service that shut Down back in
 May 20, 2014. it was inspired to be built thanks to the great development history of the wiimmfi service, hosted by Mrbean35000vr, Chadderz and a few other devs.
 
-dawnofthed 605 is the lead server owner of the dawnofthed WFC service provided. 
+Credits 
+-------Administrator-------------
+Dawnofthed Games
+------Dawnofthed Wfc Team---------
+TBHCreature
+Brandon Games
+---------Moderators-------------
+Cool Guy 2437
+Brandon Games
+TBH Creature
 
-Bandon Games is one current tester for debugging issues with the server.
+-----Maintenance Crew------------
+Dawnofthed Games
 
-The service is fully working for dolphin users but Wii os has limited functionality. but the servers are online with good support for Mario kart Wii and Full Support for Super Smash bros Brawl.
+------Special thanks to open port testers-------
+AutoChipper
+Kapitan
+Cool Guy 2437
+Brandon Games
+TBH Creature
+
+The service is fully working for dolphin users but Wii os has limited functionality. but the servers are online with good support for Mario kart Wii/DS and Full Support for Super Smash bros Brawl.
