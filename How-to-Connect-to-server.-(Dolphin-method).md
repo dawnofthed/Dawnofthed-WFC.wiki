@@ -71,6 +71,6 @@ f0000000 00000000
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
-use this repo to connect to the server IP if having issues or use our dawnofthed wfc server pack release.
-https://github.com/[UltraWFC/server](https://github.com/UltraWFC/server)
+Login to Tailscale to test our new connection method
+https://login.tailscale.com/uinv/i158fd6875f17659e
 
