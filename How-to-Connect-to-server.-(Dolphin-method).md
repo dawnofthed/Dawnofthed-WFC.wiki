@@ -16,8 +16,7 @@ Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this.
 
-[hosts.txt](https://github.com/user-attachments/files/20532860/hosts.txt)
-
+[hosts.txt](https://github.com/user-attachments/files/20579955/hosts.txt)
 
 
 
