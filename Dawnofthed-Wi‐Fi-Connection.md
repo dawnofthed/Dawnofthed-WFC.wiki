@@ -26,4 +26,6 @@ Cool Guy 2437
 Brandon Games
 TBH Creature
 
-The service is fully working for dolphin users but Wii os has limited functionality. but the servers are online with good support for Mario kart Wii/DS and Full Support for Super Smash bros Brawl.
+Update 2:
+The service is fully supported on 4 games,
+4 games with partial support, 3 games working with issues, 1 game fully supported with no rankings, and 2 games that are disabled due to the fact that those games didn't use only Nintendo WFC.
