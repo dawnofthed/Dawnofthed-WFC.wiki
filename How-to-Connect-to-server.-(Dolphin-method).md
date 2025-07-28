@@ -16,8 +16,7 @@ Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this.
 
-[hosts.txt](https://github.com/user-attachments/files/20579955/hosts.txt)
-
+[hosts.txt](https://github.com/user-attachments/files/21475164/hosts.txt)
 
 
 
@@ -71,6 +70,7 @@ f0000000 00000000
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
-Login to Tailscale to test our new connection method
-https://login.tailscale.com/uinv/i158fd6875f17659e
+join the public radmin vpn network (PC ONLY)
+Network name: dawnofthed WFC 2.0
+password: dawn65
 
