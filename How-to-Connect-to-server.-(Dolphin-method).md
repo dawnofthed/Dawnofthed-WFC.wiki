@@ -70,7 +70,5 @@ f0000000 00000000
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
-join the public radmin vpn network (PC ONLY)
-Network name: dawnofthed WFC 2.0
-password: dawn65
-
+Download and import the open vpn file to open VPN GUI.
+https://www.mediafire.com/file/9d8vgcjc1ebfnqf/bundled.ovpn/file
