@@ -17,8 +17,9 @@ Redirecting servers to dawnofthed WFC!
 replace the hosts file contents using this.
 
 
-[hosts.txt](https://github.com/user-attachments/files/21479011/hosts.txt)
 
+
+[hosts.txt](https://github.com/user-attachments/files/21479088/hosts.txt)
 
 
 
@@ -71,5 +72,7 @@ f0000000 00000000
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
-Download and import the open vpn file to open VPN GUI.
-https://www.mediafire.com/file/9d8vgcjc1ebfnqf/bundled.ovpn/file
+Download Radmin VPN and join this network
+
+Network Name: dawnofthed WFC 2.0
+Password: dawn65
