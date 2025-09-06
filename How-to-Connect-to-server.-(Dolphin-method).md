@@ -16,8 +16,10 @@ Redirecting servers to dawnofthed WFC!
 
 replace the hosts file contents using this.
 
+Keep in mind the IP address is hosted by the official servers by dawnofthed Wi-Fi Connection. to selfhost your own server, replace all ip's with your radmin ipv4 and not your real private or public IP.
 
-
+Download radmin. you must have this active to join or host lobbies.
+https://www.radmin-vpn.com/
 
 [hosts.txt](https://github.com/user-attachments/files/21479088/hosts.txt)
 
