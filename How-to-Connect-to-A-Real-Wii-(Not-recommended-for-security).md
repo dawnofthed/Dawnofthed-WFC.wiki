@@ -1,10 +1,6 @@
 1.Download brainslug wii or usb loader gx to disable Nossl checks.
 
-2.Go to dns settings in internet and Change the dns server addresses both to the address found in our discord https://discord.gg/sUvzDk8S
-
-due to security concerns, this feature is limited to a handful of trusted users.
-
-you must be approved by our admin to get access
+2.Go to dns settings in internet and Change the dns server addresses both to the address found in your own server's dns_server.py Need help? go to our discord https://discord.gg/sUvzDk8S
 
 3.Launch the hb channel and launch the patcher of your choice.
 
