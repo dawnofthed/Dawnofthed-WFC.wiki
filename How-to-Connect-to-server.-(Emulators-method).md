@@ -18,10 +18,10 @@ replace the hosts file contents using this.
 
 Keep in mind the IP address is hosted by the official servers by dawnofthed Wi-Fi Connection. to selfhost your own server, replace all ip's with your radmin ipv4 and not your real private or public IP.
 
-Download radmin. you must have this active to join or host lobbies.
-https://www.radmin-vpn.com/
+No vpn Required on our official servers but if you want to host your own easy, we recommend radmin vpn.
+[hosts.txt](https://github.com/user-attachments/files/23753918/hosts.txt)
 
-[hosts.txt](https://github.com/user-attachments/files/22284896/hosts.txt)
+
 
 
 
@@ -46,7 +46,4 @@ code here!
 
 Add the gecko code in dolphin game config, also make sure cheats are enabled in config.
 
-Download Radmin VPN and join this network
-
-Network Name: dawnofthed WFC 3.0
-Password: dawn65
+Server IP 172.8.199.18
