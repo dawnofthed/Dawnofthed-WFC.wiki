@@ -1,6 +1,6 @@
 1.Download brainslug wii or usb loader gx to disable Nossl checks.
 
-2.Go to dns settings in internet and Change the primary dns server address only to 172.8.199.18
+2.Go to dns settings in internet and Change the primary dns server address only to 172.8.199.18 and secondary to 8.8.8.8
 
 3.Launch the hb channel and launch the patcher of your choice.
 
