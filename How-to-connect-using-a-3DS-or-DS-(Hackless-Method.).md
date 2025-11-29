@@ -1,4 +1,4 @@
-"First off you must make sure your console is modded, for a hackless method, you will need a R4 Card with a sd card"
+"First off for a hackless method, you will need a R4 Card with a sd card"
 
 "Hackless method requiredments"
 1.A Micro SD Card. and SD Card Adapter. 32 GB recommended.
