@@ -1,4 +1,4 @@
-Note: (These servers are undergoing testing to verify you can access the servers.)
+
 
 
 type both the windows key and the R key and enter this path... 
