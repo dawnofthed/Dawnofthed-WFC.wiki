@@ -24,7 +24,7 @@ Here's a list of most of the error codes i know or ones you may face in our dawn
 
 23914: Mac Banned - Access to the server is denied. Your console is banned
 
-23915: SN or CFC Banned - Too many changes to console identifiers. You may only use ONE (1) MAC address per Wii console. ** This is a VaronFi and dawnofthed Wi-Fi Connection specific error code and is not present on any other server **
+23915: SN or CFC Banned - Too many changes to console identifiers. You may only use ONE (1) MAC address per Wii console. ** This is a VaronFi and dawnofthed Wi-Fi Connection specific error code and is not present on any other server **Note that you will receive this ban code more aggressively often by dawnofthed WFC's moderation to prevent ban evasion when violating there terms of service.
 
 23917 - IP Banned - Access to the server is denied for all related consoles and profiles.
 
