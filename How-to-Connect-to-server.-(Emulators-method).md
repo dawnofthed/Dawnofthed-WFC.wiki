@@ -39,6 +39,9 @@ Setup these 3 files here in \Dolphin Emulator\Wii
 clientca.pem
 clientcakey.pem
 rootca.pem
+
+UPDATE:Dawnofthed WFC is confirmed to not require a nand backup at the current moment of testing, but some servers other than dawnofthed WFC might..
+
 ---------------------------------------------
 code here!
 [Nossl.txt](https://github.com/user-attachments/files/22284902/Nossl.txt)
