@@ -1,4 +1,5 @@
-![Dawnofthed WFC logo](https://github.com/user-attachments/assets/d8d6bbd5-5488-4230-b38b-c3fce8a03d79)
+
+<img width="300" height="300" alt="cropped-dawnofthed-wfc" src="https://github.com/user-attachments/assets/ca5cc4b1-5bbf-452a-9ee3-82d981c282b5" />
 Dawnofthed-WFC wiki!
 
 
