@@ -19,8 +19,7 @@ replace the hosts file contents using this. (Make sure to remove the .txt file e
 Keep in mind the IP address is hosted by the official servers by dawnofthed Wi-Fi Connection. to selfhost your own server, replace all ip's with your radmin ipv4 and not your real private or public IP.
 
 No vpn Required on our official servers but if you want to host your own easy, we recommend radmin vpn.
-[hosts.txt](https://github.com/user-attachments/files/32362803/hosts.txt)
-
+[hosts.txt](https://github.com/user-attachments/files/33948966/hosts.txt)
 
 
 
